@@ -1,0 +1,484 @@
+{
+ "checkedOn": "2026-12-03",
+ "trends": [
+  {
+   "say": {
+    "en": "Say it: che-po-ha-gess-eo",
+    "ja": "読み方：チェポハゲッソ",
+    "ko": "체포하겠어"
+   },
+   "id": "under-arrest",
+   "category": "reels",
+   "color": "#f6d9e4",
+   "motif": "tower",
+   "title": {
+    "en": "The “You’re Under Arrest” challenge",
+    "ja": "「체포하겠어」チャレンジ",
+    "ko": "「체포하겠어」 챌린지"
+   },
+   "subtitle": {
+    "en": "ILLIT · pair challenge",
+    "ja": "ILLIT・2人で踊る",
+    "ko": "아일릿 · 2인 챌린지"
+   },
+   "body": {
+    "en": "Short clips built around ILLIT’s song “체포하겠어” (You’re Under Arrest). One person calls out the title, the partner acts locked up, and pink bars drop across the screen. Singers and actors have joined in, and fans cut clips of their favorites to the lyrics.",
+    "ja": "ILLITの曲「체포하겠어」(逮捕しちゃうぞ)を使うショート動画。ひとりがタイトルを言うと、相手は閉じ込められたポーズをとり、画面にピンクの鉄格子が下りてきます。歌手や俳優も参加し、ファンは推しの映像を歌詞に合わせて編集しています。",
+    "ko": "아일릿의 「체포하겠어」를 쓰는 짧은 영상이에요. 한 사람이 제목을 외치면 상대는 갇힌 척하고, 분홍 창살이 화면에 내려와요. 가수와 배우도 참여했고, 팬들은 좋아하는 사람의 영상을 가사에 맞춰 편집해요."
+   },
+   "tryIt": {
+    "en": "Film with a friend: one points and says “chepohagesseo”, the other poses behind the bars. Add pink bars in your editing app.",
+    "ja": "友だちと撮影。ひとりが指をさして「チェポハゲッソ」、もうひとりは鉄格子の向こうのポーズ。編集アプリでピンクの格子を追加しましょう。",
+    "ko": "친구와 함께: 한 명이 가리키며 “체포하겠어”, 다른 한 명은 창살 뒤 포즈. 편집 앱으로 분홍 창살을 넣어 보세요."
+   },
+   "search": "체포하겠어 챌린지",
+   "source": {
+    "name": "HSAD (Korean)",
+    "date": "2026-11-06",
+    "url": "https://blog.hsad.co.kr/3798"
+   },
+   "video": {
+    "id": "Gt1O1N0B4Ko",
+    "channel": "ILLIT",
+    "vertical": true
+   }
+  },
+  {
+   "say": {
+    "en": "Say it: el-eul ga-jyeo-ga",
+    "ja": "読み方：エルル カジョガ",
+    "ko": "L을 가져가"
+   },
+   "id": "take-the-l",
+   "category": "reels",
+   "color": "#dbe4f7",
+   "motif": "squid",
+   "title": {
+    "en": "“L을 가져가” (Take the L)",
+    "ja": "「L을 가져가」(Lを持っていけ)",
+    "ko": "「L을 가져가」"
+   },
+   "subtitle": {
+    "en": "Game-born dance",
+    "ja": "ゲーム発のダンス",
+    "ko": "게임에서 나온 춤"
+   },
+   "body": {
+    "en": "A short dance with a catchy line. “L” stands for a loss, so it teases someone who has just lost. It started as the “Take the L” emote in Fortnite and spread in Korea through Roblox creators.",
+    "ja": "耳に残るフレーズに合わせた短いダンス。「L」は負け(Lose)の意味で、負けた相手をからかう動きです。ゲーム「フォートナイト」のエモートが元で、韓国ではRobloxの投稿者を通じて広まりました。",
+    "ko": "귀에 남는 말과 함께 추는 짧은 춤이에요. L은 패배(Lose)를 뜻해 방금 진 사람을 놀릴 때 써요. 게임 포트나이트의 ‘Take the L’ 동작에서 시작해 국내에서는 로블록스 크리에이터를 통해 퍼졌어요."
+   },
+   "tryIt": {
+    "en": "Keep it between friends, as a joke after a game. Aimed at strangers it can come across as mocking.",
+    "ja": "ゲームのあとに友だち同士で。知らない人に向けると、ばかにしていると受け取られることがあります。",
+    "ko": "게임 끝난 뒤 친구끼리 장난으로만. 모르는 사람에게 하면 조롱으로 느껴질 수 있어요."
+   },
+   "search": "L을 가져가 챌린지",
+   "source": {
+    "name": "HSAD (Korean)",
+    "date": "2026-11-06",
+    "url": "https://blog.hsad.co.kr/3798"
+   },
+   "video": {
+    "id": "hoVJeMcSeto",
+    "channel": "권루트 로블록스",
+    "vertical": true
+   }
+  },
+  {
+   "photo": "budapest-meringue-roll",
+   "photoNote": {
+    "en": "Swedish meringue roll",
+    "ja": "スウェーデンのメレンゲロール",
+    "ko": "스웨덴식 머랭롤 참고 사진"
+   },
+   "id": "meringue-roll",
+   "category": "food",
+   "color": "#f3e3d3",
+   "motif": "bread",
+   "title": {
+    "en": "Meringue rolls",
+    "ja": "メレンゲロール",
+    "ko": "머랭롤"
+   },
+   "subtitle": {
+    "en": "머랭롤 · the queue of late November",
+    "ja": "머랭롤・11月下旬の行列",
+    "ko": "머랭롤 · 11월 말의 대기 줄"
+   },
+   "body": {
+    "en": "A rolled take on pavlova: crisp meringue around cream and fruit. Videos of its crunch, compared to stepping on snow, spread quickly, and some Seoul shops saw long queues and early sell-outs.",
+    "ja": "パブロバをロール状にしたスイーツ。サクサクのメレンゲでクリームと果物を巻きます。雪を踏むような音の動画が広まり、ソウルの一部の店では長い行列や早い完売が起きました。",
+    "ko": "파블로바를 말아 낸 디저트로, 바삭한 머랭 안에 크림과 과일을 넣어요. 눈 밟는 듯한 바삭 소리 영상이 퍼지면서 서울 일부 가게에 긴 줄과 조기 품절이 생겼어요."
+   },
+   "tryIt": {
+    "en": "Go early and check the shop’s hours first. Queues can be long.",
+    "ja": "早めに訪れ、営業時間を事前に確認。長い行列になることがあります。",
+    "ko": "일찍 가고 영업시간을 먼저 확인하세요. 줄이 길 수 있어요."
+   },
+   "search": "머랭롤",
+   "source": {
+    "name": "아주경제 (Korean)",
+    "date": "2026-11-30",
+    "url": "https://www.ajunews.com/view/20261129124018555"
+   }
+  },
+  {
+   "photo": "yogurt-mochi",
+   "photoNote": {
+    "en": "AI-generated illustration",
+    "ja": "AI生成の参考画像",
+    "ko": "AI 생성 참고 이미지"
+   },
+   "id": "fruit-mochi",
+   "category": "food",
+   "color": "#f8dcd6",
+   "motif": "orange",
+   "title": {
+    "en": "Hanjeongseon fruit rice cakes",
+    "ja": "「한정선」のフルーツ大福",
+    "ko": "한정선 과일 찹쌀떡"
+   },
+   "subtitle": {
+    "en": "한정선 · fruit & yogurt",
+    "ja": "한정선・フルーツ＆ヨーグルト",
+    "ko": "과일·요거트 찹쌀떡"
+   },
+   "body": {
+    "en": "Soft rice cake wrapped around fresh fruit and yogurt, from the dessert brand 한정선, which started in Seoul’s Seongsu neighborhood. Department store counters drew long queues in September (about ₩4,000–7,500 each, Money Today). The brand’s yogurt rice cake made with the GS25 convenience store chain passed 600,000 sales by 1 October, GS Retail said (Herald).",
+    "ja": "ソウルの聖水洞から始まったデザートブランド「한정선」の大福。薄いもちで生の果物とヨーグルトを包みます。9月には百貨店の売り場に長い行列ができました（1個約4,000〜7,500ウォン、マネートゥデイ）。コンビニGS25と共同開発したヨーグルト大福は、10月1日までに60万個を販売したとGSリテールが発表しています（ヘラルド経済）。",
+    "ko": "성수동에서 시작한 디저트 브랜드 한정선의 찹쌀떡이에요. 얇은 떡 안에 생과일과 요거트를 넣어요. 9월에는 백화점 매장에 긴 줄이 섰고(한 알 약 4,000~7,500원, 머니투데이), GS25와 함께 만든 요거트 찹쌀떡은 10월 1일까지 60만 개가 팔렸다고 GS리테일이 밝혔어요(헤럴드경제)."
+   },
+   "tryIt": {
+    "en": "Expect queues at the shops. Check which stores sell it and what is available before you go.",
+    "ja": "売り場は行列になることがあります。取扱店と在庫を確認してから出かけましょう。",
+    "ko": "매장에는 줄이 길 수 있어요. 파는 곳과 판매 중인 맛을 확인하고 가세요."
+   },
+   "search": "한정선 찹쌀떡",
+   "source": {
+    "name": "헤럴드경제 (Korean)",
+    "date": "2026-10-04",
+    "url": "https://v.daum.net/v/20261004113148326"
+   }
+  },
+  {
+   "photo": "haeundae-gunamro",
+   "photoNote": {
+    "en": "Gunam-ro, Haeundae · place photo",
+    "ja": "海雲台・九南路・場所写真",
+    "ko": "해운대 구남로 · 장소 사진"
+   },
+   "id": "haeundae-lights",
+   "category": "culture",
+   "motif": "wave",
+   "color": "#d9e6f4",
+   "title": {
+    "en": "Haeundae Light Festival, Busan",
+    "ja": "釜山・海雲台光祭り",
+    "ko": "부산 해운대 빛축제"
+   },
+   "subtitle": {
+    "en": "Busan · to Jan 10 · free",
+    "ja": "釜山・1月10日まで・無料",
+    "ko": "부산 · 1월 10일까지 · 무료"
+   },
+   "body": {
+    "en": "Gunam-ro street and Haeundae Beach light up under the theme “Deep Dive Haeundae”, every evening 18:00–23:00 from November 28 to January 10. Free to walk through.",
+    "ja": "九南路と海雲台海水浴場が「DEEP DIVE HAEUNDAE」をテーマに光で彩られます。11月28日～1月10日、毎日18:00～23:00。無料で歩いて見られます。",
+    "ko": "해운대 구남로와 해운대해수욕장 일대가 ‘DEEP DIVE HAEUNDAE’를 주제로 빛으로 꾸며져요. 11월 28일부터 1월 10일까지 매일 18:00~23:00, 무료예요."
+   },
+   "tryIt": {
+    "en": "Get off at Haeundae Station (Line 2), walk Gunam-ro to the beach, then warm up with eomuk (fish cake) on the way back.",
+    "ja": "地下鉄2号線海雲台駅から九南路を歩いて海へ。帰りはおでんで温まって。",
+    "ko": "2호선 해운대역에서 내려 구남로를 따라 바다까지 걸어가고, 돌아오는 길에 어묵으로 몸을 녹여 보세요."
+   },
+   "search": "해운대 빛축제",
+   "source": {
+    "name": "대한민국 구석구석",
+    "date": "2026-12-03",
+    "url": "https://korean.visitkorea.or.kr/kfes/detail/fstvlDetail.do?fstvlCntntsId=b3b7a23c-c7f6-45db-930a-b139e4d8cd9f"
+   }
+  },
+  {
+   "photo": "gwangbok-tree",
+   "photoNote": {
+    "en": "Gwangbok-ro tree festival · photo from an earlier year",
+    "ja": "光復路ツリー祭り・過去の年の写真",
+    "ko": "광복로 트리축제 · 예전 해 사진"
+   },
+   "id": "gwangbok-tree",
+   "category": "culture",
+   "motif": "tower",
+   "color": "#f3dcd6",
+   "title": {
+    "en": "Gwangbok-ro Christmas tree street, Busan",
+    "ja": "釜山・光復路のツリー通り",
+    "ko": "부산 광복로 겨울빛 트리축제"
+   },
+   "subtitle": {
+    "en": "Busan · from Dec 4 · free",
+    "ja": "釜山・12月4日から・無料",
+    "ko": "부산 · 12월 4일부터 · 무료"
+   },
+   "body": {
+    "en": "Busan’s old downtown in Jung-gu fills Gwangbok-ro with a giant tree and lights for 59 days, December 4 to January 31, 17:30–22:30, with street concerts and lights up on the hillside Sanbok Road too. Christmas crafts run December 25–26.",
+    "ja": "釜山の旧市街・中区の光復路に大きなツリーと光の通りが登場。12月4日～1月31日の59日間、17:30～22:30。路上ライブがあり、山腹道路も光で飾られます。12月25～26日はクリスマス工作体験も。",
+    "ko": "부산 중구 광복로에 대형 트리와 빛의 거리가 59일 동안 열려요. 12월 4일부터 1월 31일까지 17:30~22:30, 거리 공연이 있고 산복도로도 빛으로 꾸며져요. 12월 25~26일에는 크리스마스 만들기 체험도 있어요."
+   },
+   "tryIt": {
+    "en": "Combine it with Nampo-dong street food and BIFF Square, a short walk away (Nampo Station, Line 1).",
+    "ja": "地下鉄1号線南浦駅すぐ。南浦洞の屋台やBIFF広場と一緒に回ってみて。",
+    "ko": "1호선 남포역에서 가까워요. 남포동 길거리 음식, BIFF 광장과 함께 둘러보세요."
+   },
+   "search": "광복로 트리축제",
+   "source": {
+    "name": "뉴스1",
+    "date": "2026-11-30",
+    "url": "https://www.news1.kr/local/busan-gyeongnam/6370968"
+   }
+  },
+  {
+   "photo": "jjimjilbang",
+   "photoNote": {
+    "en": "Sikhye and baked eggs · illustration",
+    "ja": "シッケと焼き卵・イラスト",
+    "ko": "식혜와 맥반석 계란 · 일러스트"
+   },
+   "id": "jjimjilbang",
+   "category": "culture",
+   "motif": "orange",
+   "color": "#f5e2c8",
+   "title": {
+    "en": "Jjimjilbang: the Korean sauna night",
+    "ja": "チムジルバンで温まる夜",
+    "ko": "찜질방에서 몸 녹이기"
+   },
+   "subtitle": {
+    "en": "In almost every city · often open 24 hours",
+    "ja": "どの街にも・24時間営業も多い",
+    "ko": "어느 도시에나 · 24시간 영업도 많아요"
+   },
+   "body": {
+    "en": "A jjimjilbang is a bathhouse plus heated common rooms where you get a T-shirt and shorts, rest on warm floors and stay as long as you like. Locals go with friends and family, especially in winter. Many open 24 hours and some travellers use them as a cheap overnight stop.",
+    "ja": "チムジルバンは銭湯と温かい休憩室がセットの施設。館内着を着て、温かい床でのんびり過ごします。冬は友だちや家族と行くのが定番。24時間営業の店も多く、安く一晩過ごす旅行者もいます。",
+    "ko": "찜질방은 목욕탕과 뜨끈한 휴게 공간이 함께 있는 곳이에요. 찜질복을 입고 따뜻한 바닥에서 쉬다 가요. 겨울엔 친구·가족과 많이 가고, 24시간 하는 곳이 많아서 하룻밤 묵어 가는 여행자도 있어요."
+   },
+   "tryIt": {
+    "en": "Order sikhye (sweet rice drink) and baked eggs, then do the towel “lamb head” fold.",
+    "ja": "シッケ（甘い米の飲み物）と焼き卵を頼んで、タオルで「羊頭巻き」をしてみて。",
+    "ko": "식혜와 맥반석 계란을 시키고, 수건으로 양머리를 만들어 보세요."
+   },
+   "search": "찜질방 꿀팁",
+   "source": {
+    "name": "위키백과",
+    "date": "2026-12-03",
+    "url": "https://ko.wikipedia.org/wiki/찜질방"
+   }
+  },
+  {
+   "photo": "pc-bang",
+   "photoNote": {
+    "en": "A PC bang (gaming café) · example",
+    "ja": "PCバン（ゲームカフェ）・例",
+    "ko": "PC방 · 예시"
+   },
+   "id": "pc-bang",
+   "category": "culture",
+   "motif": "squid",
+   "color": "#e2def3",
+   "title": {
+    "en": "PC bang: gaming café culture",
+    "ja": "PCバン：ゲームカフェ文化",
+    "ko": "PC방: 게임하고 밥까지"
+   },
+   "subtitle": {
+    "en": "Near every station · pay by the hour",
+    "ja": "駅の近くならどこでも・時間制",
+    "ko": "역 앞마다 · 시간제 요금"
+   },
+   "body": {
+    "en": "Rows of fast gaming PCs, comfy chairs and a full food menu delivered to your seat. You pay by the hour at a kiosk, and staying late with friends is part of the fun.",
+    "ja": "高性能のゲーミングPCが並び、椅子も快適。席まで料理を届けてくれるメニューもあります。キオスクで時間制で支払い、友だちと夜まで遊ぶのも定番。",
+    "ko": "고사양 게임용 PC와 편한 의자, 자리까지 갖다주는 음식 메뉴까지 있어요. 키오스크에서 시간 단위로 결제하고, 친구들과 늦게까지 노는 것도 재미예요."
+   },
+   "tryIt": {
+    "en": "Order ramyeon or tteokbokki to your seat and play one round with a local friend.",
+    "ja": "席からラーメンかトッポッキを頼んで、韓国の友だちと一戦してみて。",
+    "ko": "자리에서 라면이나 떡볶이를 시켜 놓고 친구와 한 판 해 보세요."
+   },
+   "search": "PC방 음식 먹방",
+   "source": {
+    "name": "위키백과",
+    "date": "2026-12-03",
+    "url": "https://ko.wikipedia.org/wiki/PC방"
+   }
+  },
+  {
+   "photo": "noraebang",
+   "photoNote": {
+    "en": "Coin noraebang booths · illustration",
+    "ja": "コインノレバンのブース・イラスト",
+    "ko": "코인노래방 부스 · 일러스트"
+   },
+   "id": "noraebang",
+   "category": "culture",
+   "motif": "bread",
+   "color": "#f6d9e4",
+   "title": {
+    "en": "Noraebang: coin karaoke rooms",
+    "ja": "ノレバン：コインカラオケ",
+    "ko": "코인노래방에서 한 곡"
+   },
+   "subtitle": {
+    "en": "Everywhere · pay by the song or by time",
+    "ja": "どこにでも・曲ごとか時間制",
+    "ko": "어디에나 · 곡당 또는 시간제"
+   },
+   "body": {
+    "en": "Private karaoke rooms are in every neighbourhood. Coin noraebang rooms are small booths for one or two people where you pay for a few songs at a time, so a quick song between plans is easy.",
+    "ja": "個室カラオケはどの街にもあります。コインノレバンは1～2人用の小さなブースで、数曲ずつ支払えるので、予定の合間に1曲だけでも気軽です。",
+    "ko": "노래방은 동네마다 있어요. 코인노래방은 한두 명이 들어가는 작은 방으로, 몇 곡씩 결제할 수 있어 일정 사이에 잠깐 한 곡 부르기 좋아요."
+   },
+   "tryIt": {
+    "en": "Search the song number of a K-pop hit you know, then press 시작 (start).",
+    "ja": "知っているK-POPの曲番号を検索して「시작（スタート）」を押してみて。",
+    "ko": "아는 K팝 곡 번호를 검색하고 ‘시작’ 버튼을 눌러 보세요."
+   },
+   "search": "코인노래방",
+   "source": {
+    "name": "위키백과",
+    "date": "2026-12-03",
+    "url": "https://ko.wikipedia.org/wiki/노래방"
+   }
+  },
+  {
+   "photo": "myeongdong-christmas",
+   "photoNote": {
+    "en": "Myeongdong at Christmas · place photo from an earlier year",
+    "ja": "クリスマスの明洞・過去の年の場所写真",
+    "ko": "크리스마스의 명동 · 예전 해 장소 사진"
+   },
+   "id": "myeongdong-christmas",
+   "category": "culture",
+   "motif": "tower",
+   "color": "#f3dcd6",
+   "title": {
+    "en": "Christmas lights in Myeongdong",
+    "ja": "明洞のクリスマスイルミネーション",
+    "ko": "명동 크리스마스 거리"
+   },
+   "subtitle": {
+    "en": "Shinsegae façade video · to Jan 31",
+    "ja": "新世界本店の外壁映像・1月31日まで",
+    "ko": "신세계 본점 외벽 영상 · 1월 31일까지"
+   },
+   "body": {
+    "en": "The whole front of the Shinsegae main store turns into a Christmas video screen every evening from 5 p.m. to midnight, November 6 to January 31. One showing runs about 3 minutes 40 seconds, it is free and outdoors, and Myeongdong’s streets fill up around it.",
+    "ja": "新世界百貨店本店の外壁全体が、11月6日から1月31日まで毎日17時から24時までクリスマス映像のスクリーンになります。1回約3分40秒、無料の屋外上映で、周りの明洞の通りは人であふれます。",
+    "ko": "신세계백화점 본점 외벽 전체가 11월 6일부터 1월 31일까지 매일 17시부터 24시까지 크리스마스 영상 화면이 돼요. 한 번에 약 3분 40초, 무료 야외 상영이고 주변 명동 거리가 사람들로 붐벼요."
+   },
+   "tryIt": {
+    "en": "Wait across the street from the store and film the moment the video changes. Weekend evenings are packed.",
+    "ja": "向かいの道から映像が切り替わる瞬間を撮ってみて。週末の夜は大混雑です。",
+    "ko": "백화점 맞은편 길에서 영상이 바뀌는 순간을 찍어 보세요. 주말 저녁은 아주 붐벼요."
+   },
+   "search": "신세계스퀘어 크리스마스",
+   "source": {
+    "name": "양손육아 (Korean)",
+    "date": "2026-12-02",
+    "url": "https://seoulwithkids.com/experience/seoul-popup-stores-december/"
+   }
+  },
+  {
+   "photo": "gg-title",
+   "photoNote": {
+    "en": "GG = good game · illustration",
+    "ja": "GG＝good game・イラスト",
+    "ko": "GG = good game · 일러스트"
+   },
+   "say": {
+    "en": "Say it: jwe-jwe-i-ya",
+    "ja": "読み方：ジュエジュエイヤ",
+    "ko": "줴줴이야"
+   },
+   "id": "gg",
+   "category": "language",
+   "motif": "wave",
+   "color": "#eeddec",
+   "title": {
+    "en": "줴줴이야 · GG!",
+    "ja": "줴줴이야・もうGG！",
+    "ko": "줴줴이야 (줴줴야)"
+   },
+   "subtitle": {
+    "en": "When the game is all but over",
+    "ja": "勝負が決まったとき",
+    "ko": "이 판은 끝났다 싶을 때"
+   },
+   "body": {
+    "en": "A playful way to stretch out GG in Korean gaming slang.",
+    "ja": "ゲームで使う「GG」をおどけて引き延ばした言い方。",
+    "ko": "게임에서 GG(지지)를 장난스럽게 늘여 부르는 말이에요."
+   },
+   "tryIt": {
+    "en": "Missed your last shot? Try “아, 줴줴이야!” with a friend.",
+    "ja": "最後のシュートを外したら、友だちに「아, 줴줴이야!」。",
+    "ko": "친구랑 게임하다 마지막 슛을 놓쳤을 때, “아, 줴줴이야!”"
+   },
+   "search": "줴줴이야 저라뎃",
+   "source": {
+    "name": "어휘마스터",
+    "date": "2026-10-19",
+    "url": "https://word.or.kr/802"
+   }
+  },
+  {
+   "photo": "hangang-sunset",
+   "photoNote": {
+    "en": "Sunset over the Han River · scene example",
+    "ja": "漢江の夕焼け・使用場面の例",
+    "ko": "한강 노을 · 상황 예시"
+   },
+   "say": {
+    "en": "Say it: na wae i sun-ga-ni yeong-won-hal kkeot gat-ji? · Reply: yeong-won-hal kkeon-ga bo-da",
+    "ja": "読み方：ナ ウェ イ スンガニ ヨンウォナル コッ カッチ？・返し：ヨンウォナル コンガ ボダ",
+    "ko": "나 왜 이 순간이 영원할 것 같지? · 영원할 건가 보다"
+   },
+   "id": "forever",
+   "category": "language",
+   "color": "#dce8ce",
+   "motif": "wave",
+   "title": {
+    "en": "“Why does this feel like it will last forever?”",
+    "ja": "「この瞬間が永遠に続きそう」",
+    "ko": "「나 왜 이 순간이 영원할 것 같지?」"
+   },
+   "subtitle": {
+    "en": "나 왜 이 순간이 영원할 것 같지?",
+    "ja": "나 왜 이 순간이 영원할 것 같지?",
+    "ko": "나 왜 이 순간이 영원할 것 같지?"
+   },
+   "body": {
+    "en": "A line from the 2022 drama “Twenty-Five Twenty-One”, answered with “영원할 건가 보다” (I guess it will). Clips pair it with a song by Reedoor. In Korea it is often used jokingly for moments that refuse to end.",
+    "ja": "2022年のドラマ「二十五、二十一」のセリフで、返事は「영원할 건가 보다」(そうみたいだね)。リドアの曲と合わせて使われます。韓国では「なかなか終わらない瞬間」に冗談で使うことが多いそうです。",
+    "ko": "2022년 드라마 「스물다섯 스물하나」의 대사로, “영원할 건가 보다”라고 받아요. 리도어의 노래와 함께 쓰이고, 끝날 줄 모르는 순간에 장난스럽게 많이 써요."
+   },
+   "tryIt": {
+    "en": "Film a queue that never moves, or a sunset you want to keep, and add the line.",
+    "ja": "全然進まない行列や、残しておきたい夕日を撮って、このセリフを添えてみましょう。",
+    "ko": "줄지 않는 대기 줄이나 붙잡고 싶은 노을을 찍고 대사를 얹어 보세요."
+   },
+   "search": "영원할 건가 보다 밈",
+   "source": {
+    "name": "HSAD (Korean)",
+    "date": "2026-11-06",
+    "url": "https://blog.hsad.co.kr/3798"
+   },
+   "video": {
+    "id": "JML9ieo1R2s",
+    "channel": "TVING",
+    "vertical": false
+   }
+  }
+ ]
+}

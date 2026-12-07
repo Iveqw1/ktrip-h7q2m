@@ -1,0 +1,307 @@
+{
+ "checkedOn": "2026-12-01",
+ "holidays": [
+  {
+   "date": "2026-12-25",
+   "name": {
+    "en": "Christmas",
+    "ja": "クリスマス",
+    "ko": "성탄절"
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "name": {
+    "en": "New Year’s Day",
+    "ja": "元日",
+    "ko": "신정"
+   }
+  },
+  {
+   "date": "2027-02-06",
+   "name": {
+    "en": "Lunar New Year holiday",
+    "ja": "旧正月の連休",
+    "ko": "설 연휴"
+   }
+  },
+  {
+   "date": "2027-02-07",
+   "name": {
+    "en": "Lunar New Year",
+    "ja": "旧正月",
+    "ko": "설날"
+   }
+  },
+  {
+   "date": "2027-02-08",
+   "name": {
+    "en": "Lunar New Year holiday",
+    "ja": "旧正月の連休",
+    "ko": "설 연휴"
+   }
+  },
+  {
+   "date": "2027-02-09",
+   "name": {
+    "en": "Substitute holiday (Lunar New Year)",
+    "ja": "振替休日（旧正月）",
+    "ko": "대체공휴일(설날)"
+   }
+  },
+  {
+   "date": "2027-03-01",
+   "name": {
+    "en": "Independence Movement Day",
+    "ja": "三一節",
+    "ko": "삼일절"
+   }
+  },
+  {
+   "date": "2027-05-01",
+   "name": {
+    "en": "Labor Day",
+    "ja": "労働節",
+    "ko": "노동절"
+   }
+  },
+  {
+   "date": "2027-05-03",
+   "name": {
+    "en": "Substitute holiday (Labor Day)",
+    "ja": "振替休日（労働節）",
+    "ko": "대체공휴일(노동절)"
+   }
+  },
+  {
+   "date": "2027-05-05",
+   "name": {
+    "en": "Children’s Day",
+    "ja": "こどもの日",
+    "ko": "어린이날"
+   }
+  },
+  {
+   "date": "2027-05-13",
+   "name": {
+    "en": "Buddha’s Birthday",
+    "ja": "釈迦誕生日",
+    "ko": "부처님오신날"
+   }
+  },
+  {
+   "date": "2027-06-06",
+   "name": {
+    "en": "Memorial Day",
+    "ja": "顕忠日",
+    "ko": "현충일"
+   }
+  },
+  {
+   "date": "2027-07-17",
+   "name": {
+    "en": "Constitution Day",
+    "ja": "制憲節",
+    "ko": "제헌절"
+   }
+  },
+  {
+   "date": "2027-07-19",
+   "name": {
+    "en": "Substitute holiday (Constitution Day)",
+    "ja": "振替休日（制憲節）",
+    "ko": "대체공휴일(제헌절)"
+   }
+  },
+  {
+   "date": "2027-08-15",
+   "name": {
+    "en": "Liberation Day",
+    "ja": "光復節",
+    "ko": "광복절"
+   }
+  },
+  {
+   "date": "2027-08-16",
+   "name": {
+    "en": "Substitute holiday (Liberation Day)",
+    "ja": "振替休日（光復節）",
+    "ko": "대체공휴일(광복절)"
+   }
+  },
+  {
+   "date": "2027-09-14",
+   "name": {
+    "en": "Chuseok holiday",
+    "ja": "秋夕の連休",
+    "ko": "추석 연휴"
+   }
+  },
+  {
+   "date": "2027-09-15",
+   "name": {
+    "en": "Chuseok",
+    "ja": "秋夕",
+    "ko": "추석"
+   }
+  },
+  {
+   "date": "2027-09-16",
+   "name": {
+    "en": "Chuseok holiday",
+    "ja": "秋夕の連休",
+    "ko": "추석 연휴"
+   }
+  },
+  {
+   "date": "2027-10-03",
+   "name": {
+    "en": "National Foundation Day",
+    "ja": "開天節",
+    "ko": "개천절"
+   }
+  },
+  {
+   "date": "2027-10-04",
+   "name": {
+    "en": "Substitute holiday (National Foundation Day)",
+    "ja": "振替休日（開天節）",
+    "ko": "대체공휴일(개천절)"
+   }
+  },
+  {
+   "date": "2027-10-09",
+   "name": {
+    "en": "Hangeul Day",
+    "ja": "ハングルの日",
+    "ko": "한글날"
+   }
+  },
+  {
+   "date": "2027-10-11",
+   "name": {
+    "en": "Substitute holiday (Hangeul Day)",
+    "ja": "振替休日（ハングルの日）",
+    "ko": "대체공휴일(한글날)"
+   }
+  },
+  {
+   "date": "2027-12-25",
+   "name": {
+    "en": "Christmas",
+    "ja": "クリスマス",
+    "ko": "성탄절"
+   }
+  },
+  {
+   "date": "2027-12-27",
+   "name": {
+    "en": "Substitute holiday (Christmas)",
+    "ja": "振替休日（クリスマス）",
+    "ko": "대체공휴일(성탄절)"
+   }
+  }
+ ],
+ "events": [
+  {
+   "id": "busan-christmas",
+   "start": "2026-11-26",
+   "end": "2026-12-25",
+   "name": {
+    "en": "Christmas Village Busan",
+    "ja": "クリスマスビレッジ釜山",
+    "ko": "크리스마스 빌리지 부산"
+   },
+   "place": {
+    "en": "Busan Cinema Center",
+    "ja": "釜山 映画の殿堂",
+    "ko": "부산 영화의전당 야외광장"
+   },
+   "note": {
+    "en": "Outdoor Christmas event with paid admission.",
+    "ja": "有料の屋外クリスマスイベント。",
+    "ko": "입장권이 필요한 야외 크리스마스 행사."
+   },
+   "source": {
+    "name": "WBCB (Korean)",
+    "date": "2026-11-25",
+    "url": "https://www.wbcb.co.kr/news/articleView.html?idxno=108014"
+   }
+  },
+  {
+   "id": "gwanghwamun-market",
+   "start": "2026-12-11",
+   "end": "2027-01-10",
+   "name": {
+    "en": "Gwanghwamun Market",
+    "ja": "光化門マーケット",
+    "ko": "광화문 마켓"
+   },
+   "place": {
+    "en": "Gwanghwamun Square, Seoul",
+    "ja": "ソウル 光化門広場",
+    "ko": "광화문광장·세종로공원"
+   },
+   "note": {
+    "en": "A free winter market in central Seoul.",
+    "ja": "ソウル中心部の無料ウィンターマーケット。",
+    "ko": "서울 도심의 무료 겨울 마켓."
+   },
+   "source": {
+    "name": "ㅍㅍㅅㅅ (Korean)",
+    "date": "2026-11-24",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=322687"
+   }
+  },
+  {
+   "id": "seoul-lantern",
+   "start": "2026-12-11",
+   "end": "2027-01-31",
+   "name": {
+    "en": "Seoul Lantern Festival",
+    "ja": "ソウルランタンフェスティバル",
+    "ko": "서울빛초롱축제"
+   },
+   "place": {
+    "en": "Cheonggyecheon stream, Seoul",
+    "ja": "ソウル 清渓川",
+    "ko": "청계천 일대"
+   },
+   "note": {
+    "en": "Evening lantern displays along the stream, 6–11 p.m., free.",
+    "ja": "川沿いの灯りの展示。18〜23時、無料。",
+    "ko": "청계천의 등불 전시. 오후 6~11시, 무료."
+   },
+   "source": {
+    "name": "ㅍㅍㅅㅅ (Korean)",
+    "date": "2026-11-24",
+    "url": "https://www.ppss.kr/news/articleView.html?idxno=322687"
+   }
+  },
+  {
+   "id": "hwacheon-ice",
+   "start": "2027-01-09",
+   "end": "2027-01-31",
+   "name": {
+    "en": "Hwacheon Sancheoneo Ice Festival",
+    "ja": "華川ヤマメ氷祭り",
+    "ko": "화천산천어축제"
+   },
+   "place": {
+    "en": "Hwacheon, Gangwon",
+    "ja": "江原道 華川",
+    "ko": "강원 화천"
+   },
+   "note": {
+    "en": "Ice fishing and winter activities. Booking details come from the organizer.",
+    "ja": "氷上の釣りと冬の遊び。予約は主催者の案内を確認。",
+    "ko": "얼음낚시와 겨울 체험. 예약은 주최 측 안내를 확인하세요."
+   },
+   "source": {
+    "name": "국제뉴스 (Korean)",
+    "date": "2026-11-13",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3751017"
+   }
+  }
+ ]
+}
